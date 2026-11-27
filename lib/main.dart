@@ -1,4 +1,3 @@
-import 'package:device_preview/device_preview.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
@@ -16,10 +15,7 @@ Future<void> main() async {
   await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
 
   runApp(
-    DevicePreview(
-      enabled: true,
-      builder: (context) => const WatchHubApp(),
-    ),
+    const WatchHubApp(),
   );
 }
 class WatchHubApp extends StatefulWidget {
@@ -42,8 +38,6 @@ class _WatchHubAppState extends State<WatchHubApp> {
       child: MaterialApp(
         title: 'WatchHub',
         useInheritedMediaQuery: true,
-        locale: DevicePreview.locale(context),
-        builder: DevicePreview.appBuilder,
         debugShowCheckedModeBanner: false,
         theme: AppTheme.light(),
         home: SplashScreen(),
