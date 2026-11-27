@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "732999320427",
+    "project_id": "e-project-23236",
+    "storage_bucket": "e-project-23236.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:732999320427:android:b236bf9551b0dc2ac0822e",
+        "android_client_info": {
+          "package_name": "com.example.watchhub"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "732999320427-67etq79c8vomtq8ei5iimqtb9uqt6cv7.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.watchhub",
+            "certificate_hash": "b9d05e7f5f72bdf562edf4b7d996c088e2acaa76"
+          }
+        },
+        {
+          "client_id": "732999320427-54b4l6sr244g8ehv4k3mpkqk8m1s7ctd.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKpv0e-VPXNTgtI9jppgYcQ30y8rgunRE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "732999320427-54b4l6sr244g8ehv4k3mpkqk8m1s7ctd.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "732999320427-1carmcrsu1a43ucovaltqtubtsopoe5j.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.watchhub"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

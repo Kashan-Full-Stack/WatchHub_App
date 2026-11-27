@@ -1,0 +1,36 @@
+name: watchhub
+description: WatchHub - Premium Watch Shopping Mobile App
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.1.2
+  google_fonts: ^6.2.1
+  cupertino_icons: ^1.0.6
+  device_preview: ^1.3.1
+  carousel_slider: ^5.1.1
+  cloud_firestore: ^6.7.1
+  form_field_validator: ^1.1.0
+  image_picker: ^1.2.3
+  firebase_core: ^4.12.1
+  firebase_auth: ^6.5.4
+  flutter_svg: ^2.2.1
+  google_sign_in: ^7.1.1
+  http: ^1.6.0
+  cloud_functions: ^6.3.5
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
